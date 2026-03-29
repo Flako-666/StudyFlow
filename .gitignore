@@ -41,3 +41,15 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+
+# Runtime data
+data/
+
+# Local config
+local.properties
